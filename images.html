@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Google Images</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="nav-link">← Google Search</a>
+  </header>
+
+  <!-- Main -->
+  <main class="main-center">
+
+    <div class="main-logo">
+      <img src="images1/google-logo.svg" alt="Google" width="272" height="92">
+    </div>
+    <p class="logo-subtitle">Images</p>
+
+    <!-- Decorative colour tiles -->
+    <div class="preview-strip" aria-hidden="true">
+      <div class="preview-tile" style="background:#e8f0fe;"></div>
+      <div class="preview-tile" style="background:#fce8e6;"></div>
+      <div class="preview-tile" style="background:#fef7e0;"></div>
+      <div class="preview-tile" style="background:#e6f4ea;"></div>
+      <div class="preview-tile" style="background:#e8f0fe;"></div>
+      <div class="preview-tile" style="background:#fce8e6;"></div>
+      <div class="preview-tile" style="background:#fef7e0;"></div>
+    </div>
+
+    <form action="https://www.google.com/search" method="GET" target="_blank">
+      <input type="hidden" name="tbm" value="isch">
+      <div class="search-wrapper">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input class="search-input" type="text" name="q"
+               autocomplete="off" spellcheck="false" aria-label="Search Images">
+      </div>
+      <div class="btn-row">
+        <button class="btn-google" type="submit">Search Images</button>
+      </div>
+    </form>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">Uganda</div>
+    <div class="footer-bot">
+      <div>
+        <a href="#">Advertising</a>
+        <a href="#">Business</a>
+        <a href="#">About</a>
+      </div>
+      <div>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
